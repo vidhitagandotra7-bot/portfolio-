@@ -1,0 +1,400 @@
+
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Personal Portfolio Website</title>
+
+        <link rel="stylesheet" href="style.css">
+
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+
+    <body>
+
+    <!-- HOME SECTION -->
+
+    <div id="header">
+        <div class="container">
+
+            <nav>
+                <h2 class="logo"><span>K</span>evin.</h2>
+
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-text">
+                <p>UI/UX Designer</p>
+                <h1>Hi, I'm <span>Kevin</span><br>
+                Jen From Australia</h1>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ABOUT SECTION -->
+
+    <div id="about">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="about-col-1">
+                    <img src="user.png" alt="Profile Photo">
+                </div>
+
+                <div class="about-col-2">
+
+                    <h1 class="sub-title">About Me</h1>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Sed nulla nibh, tincidunt sit amet sapien quis,
+                        elementum mollis lacus. Pellentesque habitant morbi
+                        tristique senectus et netus et malesuada fames ac turpis
+                        egestas. Mauris eleifend magna id ante convallis mattis.
+                        Quisque in sem tristique, dictum sapien et, accumsan libero.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link"
+                        onclick="opentab('skills', this)">Skills</p>
+
+                        <p class="tab-links"
+                        onclick="opentab('experience', this)">Experience</p>
+
+                        <p class="tab-links"
+                        onclick="opentab('education', this)">Education</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>
+                            Designing Web/App interfaces</li>
+
+                            <li><span>Web Development</span><br>
+                            Web App Development</li>
+
+                            <li><span>App Development</span><br>
+                            Building Android/iOS apps</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025 - Current</span><br>
+                            UI/UX Design Practice</li>
+
+                            <li><span>2024 - 2025</span><br>
+                            Web Development Learning</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2024 - Current</span><br>
+                            Bachelor of Computer Applications</li>
+
+                            <li><span>Computer Skills</span><br>
+                            HTML, CSS and JavaScript</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SERVICES SECTION -->
+
+    <div id="services">
+        <div class="container">
+
+            <h1 class="sub-title">My Services</h1>
+
+            <div class="services-list">
+
+                <div>
+                    <i class="fa-solid fa-code"></i>
+
+                    <h2>Web Design</h2>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Sed nulla nibh, tincidunt sit amet sapien quis,
+                        elementum mollis lacus.
+                    </p>
+
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+
+                    <h2>UI/UX Design</h2>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Sed nulla nibh, tincidunt sit amet sapien quis,
+                        elementum mollis lacus.
+                    </p>
+
+                    <a href="#">Learn more</a>
+                </div>
+
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+
+                    <h2>App Design</h2>
+
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Sed nulla nibh, tincidunt sit amet sapien quis,
+                        elementum mollis lacus.
+                    </p>
+
+                    <a href="#">Learn more</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- PORTFOLIO SECTION -->
+
+    <div id="portfolio">
+        <div class="container">
+
+            <h1 class="sub-title">My Work</h1>
+
+            <div class="work-list">
+
+                <div class="work">
+                    <img src="work-1.png" alt="Social Media App">
+
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+
+                        <p>
+                            The app connects you to the talented people
+                            around the world. Download it from play store.
+                        </p>
+
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="work-2.png" alt="Music App">
+
+                    <div class="layer">
+                        <h3>Music App</h3>
+
+                        <p>
+                            The app connects you to the talented people
+                            around the world. Download it from play store.
+                        </p>
+
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="work">
+                    <img src="work-3.png" alt="Online Shopping App">
+
+                    <div class="layer">
+                        <h3>Online Shopping App</h3>
+
+                        <p>
+                            The app connects you to the talented people
+                            around the world. Download it from play store.
+                        </p>
+
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- CONTACT SECTION -->
+
+    <div id="contact">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="contact-left">
+
+                    <h1 class="sub-title">Contact Me</h1>
+
+                    <p>
+                        <i class="fa-solid fa-paper-plane"></i>
+                        contact@example.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-square-phone"></i>
+                        0123456789
+                    </p>
+
+                    <div class="social-icons">
+
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                    </div>
+
+                    <a href="cv.pdf" download class="btn">
+                        Download CV
+                    </a>
+
+                </div>
+
+
+                <div class="contact-right">
+
+                    <form id="contact-form">
+
+                        <input type="text" name="Name"
+                        placeholder="Your Name" required>
+
+                        <input type="email" name="Email"
+                        placeholder="Your Email" required>
+
+                        <textarea name="Message" rows="6"
+                        placeholder="Your Message" required></textarea>
+
+                        <button type="submit" class="btn" id="submit-btn">
+                            Submit
+                        </button>
+
+                        <span id="msg"></span>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <div class="copyright">
+
+        <p>
+            Copyright © Kevin. Made with
+            <i class="fa-solid fa-heart"></i>
+            by Easy Tutorials
+        </p>
+
+    </div>
+
+
+    <!-- ABOUT TABS JAVASCRIPT -->
+
+    <script>
+
+    function opentab(tabname, element) {
+
+        let tablinks = document.getElementsByClassName("tab-links");
+        let tabcontents = document.getElementsByClassName("tab-contents");
+
+        for (let tablink of tablinks) {
+            tablink.classList.remove("active-link");
+        }
+
+        for (let tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+        }
+
+        element.classList.add("active-link");
+
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+    </script>
+
+
+    <!-- GOOGLE SHEETS CONTACT FORM -->
+
+    <script>
+
+    const scriptURL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE";
+
+    const form = document.getElementById("contact-form");
+    const msg = document.getElementById("msg");
+    const submitBtn = document.getElementById("submit-btn");
+
+    form.addEventListener("submit", function(e) {
+
+        e.preventDefault();
+
+        if (scriptURL.includes("PASTE_YOUR")) {
+            msg.innerHTML = "Please connect your Google Sheet first.";
+            return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = "Submitting...";
+        msg.innerHTML = "";
+
+        fetch(scriptURL, {
+            method: "POST",
+            body: new FormData(form),
+            mode: "no-cors"
+        })
+        .then(function() {
+
+            msg.innerHTML = "Message submitted! Check your Google Sheet.";
+            form.reset();
+
+        })
+        .catch(function(error) {
+
+            msg.innerHTML = "Submission failed. Please try again.";
+            console.error(error);
+
+        })
+        .finally(function() {
+
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = "Submit";
+
+        });
+
+    });
+
+    </script>
+
+    </body>
+    </html>
